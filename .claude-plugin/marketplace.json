@@ -1,0 +1,17 @@
+{
+  "name": "karmaflow",
+  "owner": {
+    "name": "Karmaflow Inc.",
+    "email": "support@karmaflow.ai"
+  },
+  "metadata": {
+    "description": "The Karmaflow.ai plugin for Claude."
+  },
+  "plugins": [
+    {
+      "name": "karmaflow",
+      "source": "./",
+      "description": "Review your customer conversations and analytics, prepare for meetings, and check your pipeline in Karmaflow.ai, through the Karmaflow connector."
+    }
+  ]
+}

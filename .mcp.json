@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "karmaflow": {
+      "type": "http",
+      "url": "${user_config.mcp_endpoint}"
+    }
+  }
+}
