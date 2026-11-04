@@ -3,13 +3,24 @@
   "displayName": "Karmaflow",
   "version": "0.1.0",
   "description": "Review your customer conversations and analytics, prepare for meetings, and check your pipeline in Karmaflow.ai, through the Karmaflow connector.",
-  "author": { "name": "Karmaflow.ai", "url": "https://karmaflow.ai" },
-  "homepage": "https://omni.karmaflow.ai/help/integrations/mcp-servers",
+  "author": {
+    "name": "Karmaflow.ai",
+    "url": "https://www.karmaflow.ai"
+  },
+  "homepage": "https://www.karmaflow.ai",
   "license": "MIT",
-  "keywords": ["crm", "analytics", "customer-conversations", "pipeline"],
+  "repository": "https://github.com/Karmaflow-ai/claude-plugin",
+  "keywords": [
+    "crm",
+    "analytics",
+    "customer-conversations",
+    "pipeline"
+  ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://omni.karmaflow.ai/help/integrations/mcp-servers",
   "privacyPolicyUrl": "https://www.karmaflow.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.karmaflow.ai/terms-of-service",
+  "supportUrl": "mailto:support@karmaflow.ai",
   "userConfig": {
     "mcp_endpoint": {
       "type": "string",
