@@ -2,7 +2,7 @@
   "mcpServers": {
     "karmaflow": {
       "type": "http",
-      "url": "${user_config.mcp_endpoint}"
+      "url": "https://mcp.karmaflow.ai/mcp"
     }
   }
 }

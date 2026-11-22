@@ -1,8 +1,8 @@
 {
   "name": "karmaflow",
   "displayName": "Karmaflow",
-  "version": "0.1.0",
-  "description": "Review your customer conversations and analytics, prepare for meetings, and check your pipeline in Karmaflow.ai, through the Karmaflow connector.",
+  "version": "0.2.0",
+  "description": "Start the day, prepare for meetings, check your pipeline, triage support, review the week and tidy your records in Karmaflow.ai, signed in as you.",
   "author": {
     "name": "Karmaflow.ai",
     "url": "https://www.karmaflow.ai"
@@ -14,19 +14,12 @@
     "crm",
     "analytics",
     "customer-conversations",
-    "pipeline"
+    "pipeline",
+    "support"
   ],
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://omni.karmaflow.ai/help/integrations/mcp-servers",
+  "documentationUrl": "https://omni.karmaflow.ai/docs/integrations/ai-assistants",
   "privacyPolicyUrl": "https://www.karmaflow.ai/privacy-policy",
   "termsOfServiceUrl": "https://www.karmaflow.ai/terms-of-service",
-  "supportUrl": "mailto:support@karmaflow.ai",
-  "userConfig": {
-    "mcp_endpoint": {
-      "type": "string",
-      "title": "Karmaflow MCP endpoint",
-      "description": "Your workspace's endpoint, https://omni.karmaflow.ai/mcp/ followed by your workspace id. Copy it from Settings, Access & security, Tenant API Access, on the MCP Server card.",
-      "required": true
-    }
-  }
+  "supportUrl": "mailto:support@karmaflow.ai"
 }
