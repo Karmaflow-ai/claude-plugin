@@ -26,10 +26,19 @@ You need a Karmaflow.ai login. There is no API key to copy.
 
 From then on Claude acts as you, with your role's permissions in that workspace, and what it changes is recorded as yours "via Claude". You can end the connection at any time in Claude's settings, or in Karmaflow.ai under your user menu, **Account Settings**, **Connected AI assistants**.
 
+## Try asking
+
+- "What needs me today?"
+- "Prep me for my next meeting with <a contact or company>."
+- "Which deals need attention?"
+- "What are customers waiting on us for?"
+- "How did customer conversations go this week?"
+- "What is missing from my records?"
+
 ## Data
 
 The plugin itself stores nothing and runs no code. Its skills ask Claude to call tools on your Karmaflow.ai workspace through the connection above. Those tools return figures from your analytics, and CRM and helpdesk records: contacts with their names and contact details, companies, deals with values, tasks, meetings and support tickets. Your workspace can have personal data removed from every result. What Karmaflow.ai does with your data: [privacy policy](https://www.karmaflow.ai/privacy-policy).
 
 ## Support
 
-Write to support@karmaflow.ai.
+Write to support@karmaflow.ai, or open an issue on [this repository](https://github.com/Karmaflow-ai/claude-plugin/issues).
