@@ -26,7 +26,7 @@ You need a Karmaflow.ai login. There is no API key to copy.
 
 From then on Claude acts as you, with your role's permissions in that workspace, and what it changes is recorded as yours "via Claude". You can end the connection at any time in Claude's settings, or in Karmaflow.ai under your user menu, **Account Settings**, **Connected AI assistants**.
 
-Step-by-step instructions, and the second address for setting up and administering a whole workspace: [Connect Claude, ChatGPT or Gemini](https://omni.karmaflow.ai/docs/integrations/ai-assistants).
+Step-by-step sign-in instructions: [Connect Claude, ChatGPT or Gemini](https://omni.karmaflow.ai/docs/integrations/ai-assistants).
 
 ## Data
 

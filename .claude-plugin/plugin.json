@@ -1,7 +1,7 @@
 {
   "name": "karmaflow",
   "displayName": "Karmaflow",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Start the day, prepare for meetings, check your pipeline, triage support, review the week and tidy your records in Karmaflow.ai, signed in as you.",
   "author": {
     "name": "Karmaflow.ai",
