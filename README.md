@@ -26,8 +26,6 @@ You need a Karmaflow.ai login. There is no API key to copy.
 
 From then on Claude acts as you, with your role's permissions in that workspace, and what it changes is recorded as yours "via Claude". You can end the connection at any time in Claude's settings, or in Karmaflow.ai under your user menu, **Account Settings**, **Connected AI assistants**.
 
-Step-by-step sign-in instructions: [Connect Claude, ChatGPT or Gemini](https://omni.karmaflow.ai/docs/integrations/ai-assistants).
-
 ## Data
 
 The plugin itself stores nothing and runs no code. Its skills ask Claude to call tools on your Karmaflow.ai workspace through the connection above. Those tools return figures from your analytics, and CRM and helpdesk records: contacts with their names and contact details, companies, deals with values, tasks, meetings and support tickets. Your workspace can have personal data removed from every result. What Karmaflow.ai does with your data: [privacy policy](https://www.karmaflow.ai/privacy-policy).

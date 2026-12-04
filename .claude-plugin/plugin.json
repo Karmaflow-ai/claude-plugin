@@ -18,7 +18,7 @@
     "support"
   ],
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://omni.karmaflow.ai/docs/integrations/ai-assistants",
+  "documentationUrl": "https://github.com/Karmaflow-ai/claude-plugin#readme",
   "privacyPolicyUrl": "https://www.karmaflow.ai/privacy-policy",
   "termsOfServiceUrl": "https://www.karmaflow.ai/terms-of-service",
   "supportUrl": "mailto:support@karmaflow.ai"
