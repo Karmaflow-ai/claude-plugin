@@ -1,17 +1,16 @@
 {
   "name": "karmaflow",
   "owner": {
-    "name": "Karmaflow Inc.",
-    "email": "support@karmaflow.ai"
+    "name": "Karmaflow Inc."
   },
   "metadata": {
-    "description": "The Karmaflow.ai plugin for Claude."
+    "description": "The Karmaflow plugin for Claude."
   },
   "plugins": [
     {
       "name": "karmaflow",
       "source": "./",
-      "description": "Start the day, prepare for meetings, check your pipeline, triage support, review the week and tidy your records in Karmaflow.ai, signed in as you."
+      "description": "Start the day, prepare for meetings, check your pipeline, triage support, review the week and tidy your records in Karmaflow, signed in as you."
     }
   ]
 }

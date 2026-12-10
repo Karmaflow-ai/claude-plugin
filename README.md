@@ -11,20 +11,11 @@ Karmaflow.ai runs AI agents that talk to your customers by chat, SMS, voice and 
 
 Claude proposes anything that changes data first (a task, a note, a deal update, a reply) and does it only after you confirm.
 
-## Set it up
+## Connection and permissions
 
-You need a Karmaflow.ai login. There is no API key to copy.
+The plugin requires a Karmaflow account. The connection uses your sign-in and the workspace you authorize. No API key is needed.
 
-1. Install the plugin. In Claude Code:
-
-   ```
-   /plugin install karmaflow --marketplace Karmaflow-ai/claude-plugin
-   ```
-
-   It connects to `https://mcp.karmaflow.ai/mcp`.
-2. When Claude asks, sign in with your Karmaflow.ai login, choose the workspace and allow what Claude may do. In Claude Code, run `/mcp`, choose **karmaflow** and sign in.
-
-From then on Claude acts as you, with your role's permissions in that workspace, and what it changes is recorded as yours "via Claude". You can end the connection at any time in Claude's settings, or in Karmaflow.ai under your user menu, **Account Settings**, **Connected AI assistants**.
+Claude acts as you, with your role's permissions in that workspace, and what it changes is recorded as yours "via Claude". You can end the connection at any time in Claude's settings, or in Karmaflow.ai under your user menu, **Account Settings**, **Connected AI assistants**.
 
 ## Try asking
 

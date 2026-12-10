@@ -1,6 +1,6 @@
 ---
 name: daily-brief
-description: Brief the user on what needs them today in Karmaflow.ai - overdue and due tasks, deals gone quiet or past their close date, tickets waiting on them, and today's meetings. Use when the user asks what is on their plate, how to start the day, or what needs them first.
+description: Brief the user on what needs them today in Karmaflow - overdue and due tasks, deals gone quiet or past their close date, tickets waiting on them, and today's meetings. Use when the user asks what is on their plate, how to start the day, or what needs them first.
 ---
 
 Read only, unless the user confirms one of the suggested actions.

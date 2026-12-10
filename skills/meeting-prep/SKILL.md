@@ -1,6 +1,6 @@
 ---
 name: meeting-prep
-description: Prepare for a meeting or call with a contact, company or deal in Karmaflow.ai. Use when the user asks to prep for a meeting, wants a brief on a person or account before talking to them, or pastes a Karmaflow calendar prompt that names a contact_id.
+description: Prepare for a meeting or call with a contact, company or deal in Karmaflow. Use when the user asks to prep for a meeting, wants a brief on a person or account before talking to them, or pastes a Karmaflow calendar prompt that names a contact_id.
 ---
 
 Read only, unless the user asks for a follow-up task.
