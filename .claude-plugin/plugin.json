@@ -1,7 +1,7 @@
 {
   "name": "karmaflow",
   "displayName": "Karmaflow",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Start the day, prepare for meetings, check your pipeline, triage support, review the week and tidy your records in Karmaflow, signed in as you.",
   "author": {
     "name": "Karmaflow",
@@ -16,10 +16,5 @@
     "customer-conversations",
     "pipeline",
     "support"
-  ],
-  "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/Karmaflow-ai/claude-plugin#readme",
-  "privacyPolicyUrl": "https://www.karmaflow.ai/privacy-policy",
-  "termsOfServiceUrl": "https://www.karmaflow.ai/terms-of-service",
-  "supportUrl": "https://github.com/Karmaflow-ai/claude-plugin/issues"
+  ]
 }
