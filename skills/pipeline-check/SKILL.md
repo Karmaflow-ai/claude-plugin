@@ -1,6 +1,6 @@
 ---
 name: pipeline-check
-description: Check the sales pipeline in Karmaflow.ai for what needs attention. Use when the user asks which deals are stalled, where the pipeline stands, what is likely to close, or what to follow up on.
+description: Check the sales pipeline in Karmaflow for what needs attention. Use when the user asks which deals are stalled, where the pipeline stands, what is likely to close, or what to follow up on.
 ---
 
 Read only, unless the user confirms a follow-up task.

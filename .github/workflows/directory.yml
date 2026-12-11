@@ -1,0 +1,62 @@
+name: Directory text check
+on: [pull_request, push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check plugin text
+        shell: python
+        run: |
+          import json
+          import re
+          from pathlib import Path
+
+          # Heuristic for recurring directory findings, not a replacement for review.
+          links = {
+              ".claude-plugin/plugin.json": {
+                  "author.url", "homepage", "repository", "documentationUrl",
+                  "privacyPolicyUrl", "termsOfServiceUrl", "supportUrl",
+              },
+              ".mcp.json": {"mcpServers.karmaflow.url"},
+          }
+          address = re.compile(r"(?i)https?://|[\w.+-]+@[\w.-]+|\b[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}\b")
+          command = re.compile(
+              r"(?i)\b(?:npm|npx|pip|curl|wget|bash|sudo|SessionStart|install|download)\b"
+              r"|\$[A-Za-z_{]|--allowedTools|settings\.json|\.mcp\.json|CLAUDE\.md|&#\d+;"
+          )
+          errors = []
+
+          def check(value, key=""):
+              if isinstance(value, dict):
+                  for k, v in value.items():
+                      check(v, f"{key}.{k}" if key else k)
+              elif isinstance(value, list):
+                  for i, v in enumerate(value):
+                      check(v, f"{key}[{i}]")
+              elif isinstance(value, str):
+                  if key in links.get(name, set()) and re.fullmatch(r"https://\S+", value):
+                      return
+                  if name == ".claude-plugin/plugin.json" and key == "icon" and value == "./.claude-plugin/icon.png":
+                      return
+                  for i, line in enumerate(value.splitlines(), 1):
+                      if command.search(line) or (not docs and address.search(line)):
+                          errors.append(f"{name} ({key or i}) review possible command or address")
+
+          for path in sorted(Path(".").rglob("*")):
+              if path.parts[0] in {".git", ".github"} or not path.is_file():
+                  continue
+              name = path.as_posix()
+              if name == ".claude-plugin/icon.png":
+                  continue
+              docs = name.lower() in {"readme.md", "changelog.md", "license", "license.md"}
+              data = path.read_text(encoding="utf-8")
+              check(json.loads(data) if path.suffix == ".json" else data)
+
+          if errors:
+              raise SystemExit("\n".join(errors))
+          print("Directory text checks passed")

@@ -1,6 +1,6 @@
 ---
 name: support-triage
-description: Look into customer support tickets in Karmaflow.ai and help answer them. Use when the user asks what customers are waiting on, wants to find tickets about a problem, asks for the state of a ticket, or wants help replying to a customer.
+description: Look into customer support tickets in Karmaflow and help answer them. Use when the user asks what customers are waiting on, wants to find tickets about a problem, asks for the state of a ticket, or wants help replying to a customer.
 ---
 
 Read first. Nothing reaches a customer unless the user confirms the exact words.
@@ -16,6 +16,6 @@ Read first. Nothing reaches a customer unless the user confirms the exact words.
 5. Read the result of every write and tell the user what happened, in their words:
    - `executed`: it went out (or the note was added);
    - `queued`: the workspace's AI policy holds it for a person to approve, so it has not gone out yet;
-   - `refused`: the workspace's AI policy does not allow it; suggest the user answers in Karmaflow.ai themselves.
+   - `refused`: the workspace's AI policy does not allow it; suggest the user answers in Karmaflow themselves.
 
 Never invent a ticket id, a customer detail or a promise the business has not made. Results may contain markers such as `[REDACTED EMAIL]` where the workspace removes personal data; leave them as they are. If a tool says you are not allowed to use it, say so plainly: the user's role in the workspace decides what this connection can do.

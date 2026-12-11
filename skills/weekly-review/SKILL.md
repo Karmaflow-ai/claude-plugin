@@ -1,6 +1,6 @@
 ---
 name: weekly-review
-description: Review how customer conversations and the user's analytics tabs (their own and the team's shared ones) went over a period in Karmaflow.ai. Use when the user asks how the week or month went, what changed, which outcomes moved, or what to act on first.
+description: Review how customer conversations and the user's analytics tabs (their own and the team's shared ones) went over a period in Karmaflow. Use when the user asks how the week or month went, what changed, which outcomes moved, or what to act on first.
 ---
 
 Read only. This skill never changes anything in Karmaflow.
