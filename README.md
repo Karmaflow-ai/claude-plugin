@@ -32,4 +32,6 @@ The plugin itself stores nothing and runs no code. Its skills ask Claude to call
 
 ## Support
 
+[Connection guide](https://omni.karmaflow.ai/help/integrations/mcp-servers) · [Terms of service](https://www.karmaflow.ai/terms-of-service)
+
 Write to support@karmaflow.ai, or open an issue on [this repository](https://github.com/Karmaflow-ai/claude-plugin/issues).
