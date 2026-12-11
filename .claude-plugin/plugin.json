@@ -1,7 +1,7 @@
 {
   "name": "karmaflow",
   "displayName": "Karmaflow",
-  "version": "0.2.7",
+  "version": "0.2.8",
   "description": "Start the day, prepare for meetings, check your pipeline, triage support, review the week and tidy your records in Karmaflow, signed in as you.",
   "author": {
     "name": "Karmaflow",
@@ -17,5 +17,6 @@
     "pipeline",
     "support"
   ],
-  "privacyPolicyUrl": "https://www.karmaflow.ai/legal/privacy"
+  "privacyPolicyUrl": "https://www.karmaflow.ai/legal/privacy",
+  "supportUrl": "https://support.portal.karmaflow.ai"
 }
